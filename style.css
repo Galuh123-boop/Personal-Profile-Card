@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+header h1 {
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #e2e8f0;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+#profile-card {
+    background: rgba(30, 41, 59, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    width: 360px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#profile-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
+
+.profile-image img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-image img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.7);
+}
+
+.profile-header h2 {
+    font-size: 1.5rem;
+    color: #f8fafc;
+    margin-bottom: 0.3rem;
+}
+
+.profile-header .role {
+    font-size: 0.95rem;
+    color: #94a3b8;
+    margin-bottom: 1.2rem;
+}
+
+.profile-info {
+    text-align: left;
+    background: rgba(15, 23, 42, 0.6);
+    border-radius: 15px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.profile-info h3 {
+    font-size: 1rem;
+    color: #38bdf8;
+    margin-bottom: 0.5rem;
+    border-left: 3px solid #38bdf8;
+    padding-left: 0.5rem;
+}
+
+.profile-info p,
+.profile-info li {
+    font-size: 0.9rem;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+.profile-info ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.skills li {
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 12px;
+    padding: 0.4rem 0.7rem;
+    display: inline-block;
+    margin: 0.2rem 0.3rem;
+    font-size: 0.85rem;
+    color: #bae6fd;
+}
+
+#profile-card nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-accent {
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #38bdf8;
+    color: #0f172a;
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+.btn-primary:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 12px rgba(0, 123, 255, 0.4);
+}
+
+.btn-secondary {
+    background: #475569;
+    color: #f8fafc;
+    box-shadow: 0 4px 8px rgba(108, 117, 125, 0.3);
+}
+.btn-secondary:hover {
+    background: #64748b;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(108, 117, 125, 0.4);
+}
+
+.btn-accent {
+    background: #facc15;
+    color: #1e293b;
+    box-shadow: 0 4px 8px rgba(67, 81, 16, 0.3);
+}
+.btn-accent:hover {
+    background: #eab308;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(67, 81, 16, 0.3);
+}
+
+#profile-card footer p {
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+body > footer {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
